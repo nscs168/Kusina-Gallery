@@ -1,0 +1,8 @@
+.Navbar {
+  display: none !important;
+}
+
+.App {
+  min-height: 100vh;
+  background: var(--mk-bg, #f6f7fb);
+}
